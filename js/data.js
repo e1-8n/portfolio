@@ -4,7 +4,7 @@
 const projects = [
   {
     title: "SmartRecycle AI — تصنيف النفايات بالصور",
-    description: "تصنيف 15,493 صورة نفايات إلى 12 فئة ومقارنة خمسة نماذج. بنيت نموذج CNN من الصفر ونموذج نقل التعلّم EfficientNetB0 اللي حقق أعلى دقة (96.1%) بين النماذج.",
+    description: "مقارنة خمسة نماذج لتصنيف 15,493 صورة نفايات إلى 12 فئة. كان دوري نماذج التعلم العميق: CNN من الصفر (Macro F1 = 0.79) ونموذج نقل التعلّم EfficientNetB0 بمرحلتين، واللي حقق أعلى دقة بين النماذج (96.1%).",
     category: "ml",
     tags: ["Python", "Keras", "CNN", "EfficientNetB0"],
     image: "assets/images/smartrecycle.svg",
@@ -39,11 +39,20 @@ const projects = [
     code: ""
   },
   {
-    title: "تحليل الطاقة المتجددة في السعودية",
-    description: "لوحة Tableau تفاعلية على 715 وحدة توليد من بيانات Global Energy Monitor، تقيس هل المشاريع الحالية تكفي لهدف 50% طاقة متجددة في 2030. بنيت الرسم الرابع واللوحة المجمّعة وكتبت القصة والاستنتاجات.",
+    title: "الطاقة المتجددة في السعودية — هل نوصل لهدف 2030؟",
+    description: "لوحة Tableau تفاعلية بأربع رسوم مترابطة على 715 وحدة توليد من بيانات Global Energy Monitor. بنيت رسم حصة الطاقة المتجددة مقابل هدف 50% واللوحة المجمّعة وكتبت القصة: الحصة تصل لنحو 23% فقط بحلول 2030.",
     category: "data",
     tags: ["Tableau", "Dashboard", "Data Cleaning", "Storytelling"],
     image: "assets/images/power-plants.svg",
+    demo: "",
+    code: ""
+  },
+  {
+    title: "ذروة الزحام في المدن السعودية",
+    description: "مشروع فردي: نظّفت 66,639 قراءة مرورية من TomTom في Excel و Power Query وبنيت لوحة Power BI بمقاييس DAX. الرياض أكثر زحاماً بـ 1.6 ضعف جدة، والذروة 5–6 مساءً، وأيام الأسبوع أزحم بـ 44% — مع توصية لهيئة الطرق.",
+    category: "data",
+    tags: ["Power BI", "DAX", "Power Query", "Excel"],
+    image: "assets/images/traffic.svg",
     demo: "",
     code: ""
   },
